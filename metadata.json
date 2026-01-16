@@ -1,0 +1,7 @@
+{
+  "name": "HelpKart",
+  "description": "A global community-driven marketplace connecting service seekers with local providers for home repairs, maintenance, and help—completely free.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
